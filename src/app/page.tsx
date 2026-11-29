@@ -37,20 +37,6 @@ export default function Home() {
       </section>
 
       <Section>
-        <Reveal><H2>{t.home.pillars}</H2></Reveal>
-        <div className="grid gap-5 md:grid-cols-3">
-          {t.home.items.map((i, n) => (
-            <Reveal key={i.t} delay={n * 100}>
-              <Card className="h-full">
-                <h3 className="mb-2 font-display text-lg font-bold text-cyan-glow">{i.t}</h3>
-                <p className="text-white/70">{i.d}</p>
-              </Card>
-            </Reveal>
-          ))}
-        </div>
-      </Section>
-
-      <Section>
         <Reveal><H2>{t.home.featured}</H2></Reveal>
         <div className="grid items-center gap-8 md:grid-cols-2">
           <Reveal><ConceptImage src={IMG.okapKey} alt="OKAP CITY RP key art" className="aspect-[3/2]" /></Reveal>
@@ -58,7 +44,7 @@ export default function Home() {
             <p className="mb-6 text-lg text-white/75">{t.home.featuredIntro}</p>
             <div className="mb-6 flex flex-wrap gap-2">
               {FACTIONS.map((f) => (
-                <span key={f} className="rounded-full border border-violet-glow/40 bg-violet-glow/10 px-3 py-1 text-sm">{t.games.factions[f].name}</span>
+                <span key={f} className="rounded-full border border-violet-glow/40 bg-violet-glow/10 px-3 py-1 text-sm">{t.games.factions[f]}</span>
               ))}
             </div>
             <Link href="/games" className="btn-primary">{t.learn}</Link>

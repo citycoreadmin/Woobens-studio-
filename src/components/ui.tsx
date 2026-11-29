@@ -39,7 +39,7 @@ export function ConceptImage({ src, alt, className = "", showBadge = true, conta
   return (
     <div className={`group relative overflow-hidden rounded-2xl border border-white/10 bg-panel ${className}`}>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={asset(src)} alt={alt} loading="lazy" className={`h-full w-full transition duration-700 group-hover:scale-105 ${contain ? "object-contain" : "object-cover"}`} />
+      <img src={asset(src)} alt={alt} loading="lazy" className={`h-full w-full transition duration-700 group-hover:scale-105 ${contain ? "object-contain" : "object-cover object-top"}`} />
       {showBadge && (
         <span className="absolute start-3 top-3 rounded-full border border-cyan-glow/40 bg-black/70 px-3 py-1 text-xs font-medium uppercase tracking-wide text-cyan-glow backdrop-blur">
           {t.concept}

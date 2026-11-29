@@ -28,10 +28,9 @@ export default function Games() {
           {FACTIONS.map((f, i) => (
             <Reveal key={f} delay={(i % 3) * 100}>
               <Card className="h-full overflow-hidden !p-0">
-                <ConceptImage src={IMG[f]} alt={g.factions[f].name} className="aspect-[4/3] !rounded-none !border-0" />
+                <ConceptImage src={IMG[f]} alt={g.factions[f]} className="aspect-[4/3] !rounded-none !border-0" />
                 <div className="p-5">
-                  <h3 className="font-display text-lg font-bold text-cyan-glow">{g.factions[f].name}</h3>
-                  <p className="mt-1 text-sm text-white/70">{g.factions[f].d}</p>
+                  <h3 className="font-display text-lg font-bold text-cyan-glow">{g.factions[f]}</h3>
                 </div>
               </Card>
             </Reveal>

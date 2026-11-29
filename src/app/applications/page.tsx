@@ -2,7 +2,7 @@
 
 import { useLang } from "@/components/LangProvider";
 import { Reveal } from "@/components/Reveal";
-import { Card, H2, PageHero, Section } from "@/components/ui";
+import { PageHero, Section } from "@/components/ui";
 import { asset, IMG } from "@/lib/assets";
 
 export default function Applications() {
@@ -22,19 +22,6 @@ export default function Applications() {
             <h2 className="mt-1 font-display text-3xl font-bold md:text-4xl">{a.name}</h2>
             <p className="mt-4 text-lg text-white/75">{a.text}</p>
           </Reveal>
-        </div>
-      </Section>
-      <Section>
-        <Reveal><H2>{a.featuresTitle}</H2></Reveal>
-        <div className="grid gap-5 sm:grid-cols-2">
-          {a.features.map((f, i) => (
-            <Reveal key={f.t} delay={(i % 2) * 100}>
-              <Card className="h-full">
-                <h3 className="font-display font-bold text-cyan-glow">{f.t}</h3>
-                <p className="mt-1 text-white/70">{f.d}</p>
-              </Card>
-            </Reveal>
-          ))}
         </div>
       </Section>
     </>
