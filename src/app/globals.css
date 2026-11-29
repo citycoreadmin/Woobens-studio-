@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #05060d;
+  color: #fff;
+  font-family: Inter, system-ui, "Segoe UI", Tahoma, sans-serif;
+  overflow-x: hidden;
+}
+
+.bg-grid {
+  background-image: linear-gradient(rgba(30, 144, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139, 92, 246, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, #000 30%, transparent 75%);
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center rounded-full bg-gradient-to-r from-electric via-violet-glow to-electric bg-[length:200%_auto] px-6 py-3 font-semibold text-white shadow-[0_0_28px_-6px_#1e90ff] transition hover:-translate-y-0.5 animate-gradient;
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center rounded-full border border-white/25 px-6 py-3 font-semibold text-white transition hover:border-cyan-glow hover:text-cyan-glow;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
